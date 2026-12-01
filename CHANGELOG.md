@@ -1,3 +1,10 @@
+## [2.2.5](https://github.com/OutSystems/cordova-outsystems-barcode/compare/2.2.4...2.2.5) (2026-12-01)
+
+
+### Bug Fixes
+
+* **android:** bump ionbarcode-android to 2.1.2 ([#60](https://github.com/OutSystems/cordova-outsystems-barcode/issues/60)) ([8ebff52](https://github.com/OutSystems/cordova-outsystems-barcode/commit/8ebff528244c971c7d9d937a6e97cdb4f1fd614e))
+
 ## [2.2.4](https://github.com/OutSystems/cordova-outsystems-barcode/compare/2.2.3...2.2.4) (2026-11-09)
 
 
