@@ -21,7 +21,8 @@ repositories{
 }
 
 dependencies {
-    implementation("io.ionic.libs:ionbarcode-android:2.1.2@aar")
+    // TEST ONLY: local build of OSBarcodeLib-Android (RMET-4398 + #58 + #65). Never merge.
+    implementation(files("${project.projectDir}/libs/ionbarcode-android.aar"))
 
     implementation 'androidx.appcompat:appcompat:1.7.1'
     implementation "androidx.activity:activity-ktx:1.9.3"
