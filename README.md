@@ -81,6 +81,7 @@ The action is composed of the following parameters:
 	- **cancelButtonAccessibilityLabel**: A text used as the accessibility label (alternative text) read by screen readers for the cancel button. When omitted or empty, no accessibility label is set.
 	- **torchButtonOnAccessibilityLabel**: A text used as the accessibility label read by screen readers for the torch button when the torch is on. When omitted or empty, no accessibility label is set.
 	- **torchButtonOffAccessibilityLabel**: A text used as the accessibility label read by screen readers for the torch button when the torch is off. When omitted or empty, no accessibility label is set.
+	- **vibrateOnScan**: A boolean that determines whether the device vibrates when a barcode is recognised. Defaults to true; set it to false to disable the vibration, e.g. if your app gives its own feedback after a scan.
 - **successCallback**: A structure indicating that the action was successful. It returns a **ScanResult**: a text containing the value associated with the scanned barcode.
 - **errorCallback**: A structure indicating that the action was not successful. It returns an "error" structure, composed of:
 	- **code**: A text containing the error code.

@@ -12,6 +12,7 @@ extension OSBARCScanParameters: Decodable {
         case cancelButtonAccessibilityLabel
         case torchButtonOnAccessibilityLabel
         case torchButtonOffAccessibilityLabel
+        case vibrateOnScan
     }
     
     public init(from decoder: Decoder) throws {
@@ -37,6 +38,7 @@ extension OSBARCScanParameters: Decodable {
         let cancelButtonAccessibilityLabel = try container.decodeIfPresent(String.self, forKey: .cancelButtonAccessibilityLabel)
         let torchButtonOnAccessibilityLabel = try container.decodeIfPresent(String.self, forKey: .torchButtonOnAccessibilityLabel)
         let torchButtonOffAccessibilityLabel = try container.decodeIfPresent(String.self, forKey: .torchButtonOffAccessibilityLabel)
+        let vibrateOnScan = try container.decodeIfPresent(Bool.self, forKey: .vibrateOnScan) ?? true
 
         self.init(
             scanInstructions: scanInstructions,
@@ -46,7 +48,8 @@ extension OSBARCScanParameters: Decodable {
             hint: hint,
             cancelButtonAccessibilityLabel: cancelButtonAccessibilityLabel,
             torchButtonOnAccessibilityLabel: torchButtonOnAccessibilityLabel,
-            torchButtonOffAccessibilityLabel: torchButtonOffAccessibilityLabel
+            torchButtonOffAccessibilityLabel: torchButtonOffAccessibilityLabel,
+            vibrateOnScan: vibrateOnScan
         )
     }
 }
