@@ -13,7 +13,7 @@ exports.scanBarcode = function (options, successCallback, errorCallback) {
     let cancelButtonAccessibilityLabel = options.cancelButtonAccessibilityLabel;
     let torchButtonOnAccessibilityLabel = options.torchButtonOnAccessibilityLabel;
     let torchButtonOffAccessibilityLabel = options.torchButtonOffAccessibilityLabel;
-    let vibrateOnScan = options.vibrateOnScan !== false; // defaults to true
+    let vibrateOnScan = options.vibrateOnScan === true; // defaults to false
 
     let args = [{scanInstructions, cameraDirection, scanOrientation, scanButton, scanText, hint, androidScanningLibrary, cancelButtonAccessibilityLabel, torchButtonOnAccessibilityLabel, torchButtonOffAccessibilityLabel, vibrateOnScan}];
 
