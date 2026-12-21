@@ -23,7 +23,10 @@ let package = Package(
                 .product(name: "Cordova", package: "cordova-ios"),
                 .product(name: "OSBarcodeLib", package: "OSBarcodeLib-iOS")
             ],
-            path: "src/ios"
+            path: "src/ios",
+            // SPM uses OSBarcodeLib 3.1.0, which has vibrateOnScan. The CocoaPods pod in plugin.xml
+            // is pinned to 3.0.1 (3.1.0 is not on the read-only trunk) and does not set this flag.
+            swiftSettings: [.define("OSBARCODELIB_VIBRATE_ON_SCAN")]
         )
     ]
 )
