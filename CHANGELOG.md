@@ -1,3 +1,10 @@
+# [2.3.0](https://github.com/OutSystems/cordova-outsystems-barcode/compare/2.2.6...2.3.0) (2026-12-22)
+
+
+### Features
+
+* add vibrateOnScan option to control vibration on scan ([#62](https://github.com/OutSystems/cordova-outsystems-barcode/issues/62)) ([58d79a5](https://github.com/OutSystems/cordova-outsystems-barcode/commit/58d79a56f5ae9cb16716948f1d94d091d385a8fc))
+
 ## [2.2.6](https://github.com/OutSystems/cordova-outsystems-barcode/compare/2.2.5...2.2.6) (2026-12-04)
 
 
